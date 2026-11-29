@@ -131,7 +131,7 @@ function vf_footer_html(): string
 {
     return '<footer class="foot">'
         . '<p><strong>VortaForge documentation</strong> &mdash; published from '
-        . '<a href="https://github.com/vortaforge/docs">vortaforge/docs</a>. '
+        . '<a href="https://github.com/vortaforge-dev/docs">vortaforge-dev/docs</a>. '
         . 'Corrections go there, not here.</p>'
         . '<p>The datapacks under <code>archived/</code> are kept as readable '
         . 'history. They are archived and disarmed: not maintained, not '
