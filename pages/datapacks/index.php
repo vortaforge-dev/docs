@@ -121,7 +121,7 @@ ob_start();
 
 <h2>If you want to read one</h2>
 <p>They are ordinary folder trees under <code>archived/packs/</code> in the
-   <a href="https://github.com/vortaforge/core">core repository</a>. Nothing needs
+   <a href="https://github.com/vortaforge-dev/core">core repository</a>. Nothing needs
    to be built. To inspect one without running it, read
    <code>data/&lt;namespace&gt;/function/</code>; the load order is whatever the
    <code>#minecraft:load</code> tag names.</p>

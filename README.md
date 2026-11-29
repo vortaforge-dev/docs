@@ -1,4 +1,4 @@
-# vortaforge/docs
+# vortaforge-dev/docs
 
 Complete documentation for VortaForge.
 

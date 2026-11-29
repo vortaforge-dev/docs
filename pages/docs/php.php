@@ -244,7 +244,7 @@ vf_render($section, $file, $title, $description, $body, $crumbs);</code></pre>
 
 <h2 id="archived">The archived script</h2>
 <p>Before this site was PHP, an unrelated generator lived in the
-   <a href="https://github.com/vortaforge/core">core repository</a>:
+   <a href="https://github.com/vortaforge-dev/core">core repository</a>:
    <code>archived/site/build_site_data.php</code>. It is kept there as readable
    history and never runs.</p>
 
