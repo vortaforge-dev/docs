@@ -1,1 +1,1 @@
-Kapatıldı. Sonun başlangıcı.
+Closed. The beginning of the end.
